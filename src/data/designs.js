@@ -3,7 +3,7 @@ export const designs = [
     id: 1,
     name: "Coat Pant",
     category: "Men's Tailoring",
-    image: "/images/coatPent.jpeg",
+    image: "/images/coatpant.jpg",
     description: "Sharp formal wear tailored around your measurements and personal style.",
   },
   {

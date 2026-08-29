@@ -95,7 +95,7 @@
 .hamburger span {
   width: 24px;
   height: 2px;
-  background: var(--white);
+  background: #273873;
   border-radius: 2px;
   transition: var(--transition);
 }
@@ -106,7 +106,7 @@
 
 @media (max-width: 860px) {
   .links { display: none; }
-  .navCta { display: none; }
+  .navCta { display: none !important; }
   .hamburger { display: flex; }
   .mobileMenu {
     display: flex;
