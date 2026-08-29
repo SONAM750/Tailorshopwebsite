@@ -1,0 +1,36 @@
+.heading { text-align: center; margin-bottom: 52px; }
+.heading .section-label { color: var(--gold-light); }
+.heading .section-title { color: var(--white); }
+.heading .section-title em { color: var(--gold-light); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(176, 138, 74, 0.2);
+  border-radius: 4px;
+  padding: 30px 24px;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.card:hover { transform: translateY(-4px); border-color: var(--gold); }
+
+.card span {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 14px;
+}
+
+.card h3 { color: var(--white); font-size: 1.2rem; margin-bottom: 8px; }
+
+.card p { color: rgba(255, 255, 255, 0.62); font-size: .86rem; line-height: 1.6; }
+
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }

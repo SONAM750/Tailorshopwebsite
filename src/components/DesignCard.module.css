@@ -1,0 +1,56 @@
+.card {
+  background: var(--white);
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover { transform: translateY(-5px); box-shadow: 0 16px 44px rgba(12, 28, 50, 0.1); }
+
+.imageWrap { position: relative; overflow: hidden; }
+
+.imageWrap img { width: 100%; height: 300px; object-fit: cover; transition: transform 0.5s ease; }
+.card:hover .imageWrap img { transform: scale(1.04); }
+
+.category {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(12, 28, 50, 0.9);
+  color: var(--gold-light);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 5px 10px;
+  border-radius: 2px;
+}
+
+.body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+
+.body h3 { font-size: 1.3rem; margin-bottom: 6px; }
+
+.body p { font-size: .88rem; color: var(--muted); margin-bottom: 18px; flex: 1; }
+
+.footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+.price { font-size: .78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+
+.enquire {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--whatsapp);
+  color: var(--white);
+  font-size: .82rem;
+  font-weight: 700;
+  padding: 9px 16px;
+  border-radius: 2px;
+  transition: background var(--transition);
+}
+
+.enquire:hover { background: #1f9f50; }
+
+@media (max-width: 480px) { .imageWrap img { height: 240px; } }

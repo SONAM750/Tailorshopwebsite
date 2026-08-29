@@ -1,0 +1,31 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 44px;
+}
+
+.filterBtn {
+  padding: 8px 18px;
+  font-size: .82rem;
+  font-weight: 600;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--muted);
+  transition: all var(--transition);
+}
+
+.filterBtn:hover { border-color: var(--gold); color: var(--navy); }
+
+.filterActive { background: var(--navy); color: var(--white); border-color: var(--navy); }
+
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .grid { grid-template-columns: 1fr; } .filterBtn { padding: 7px 14px; font-size: .78rem; } }

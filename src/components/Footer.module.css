@@ -1,0 +1,99 @@
+.footer {
+  background: var(--navy);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 64px 24px 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.3fr;
+  gap: 40px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.name {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--white);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-style: italic;
+  color: var(--gold-light);
+  font-size: .92rem;
+  margin-bottom: 6px;
+}
+
+.story {
+  font-size: .82rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.grid h4 {
+  font-family: var(--font-body);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.links a {
+  font-size: .88rem;
+  color: rgba(255, 255, 255, 0.65);
+  transition: color var(--transition);
+}
+
+.links a:hover { color: var(--gold-light); }
+
+.grid > div:last-child a {
+  display: block;
+  font-size: .88rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 8px;
+  transition: color var(--transition);
+}
+
+.grid > div:last-child a:hover { color: var(--gold-light); }
+
+.grid > div:last-child p {
+  font-size: .88rem;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.footerWhatsApp {
+  color: var(--whatsapp) !important;
+  font-weight: 700 !important;
+}
+
+.bottom {
+  max-width: var(--max-width);
+  margin: 44px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(176, 138, 74, 0.18);
+  display: flex;
+  justify-content: space-between;
+  font-size: .78rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 720px) {
+  .grid { grid-template-columns: 1fr; gap: 28px; text-align: center; }
+  .links { align-items: center; }
+  .grid > div:last-child a, .grid > div:last-child p { text-align: center; }
+  .bottom { flex-direction: column; gap: 6px; text-align: center; }
+}

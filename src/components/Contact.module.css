@@ -1,0 +1,77 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.section-label { color: var(--gold-light); }
+.section-title { color: var(--white); }
+.section-title em { color: var(--gold-light); }
+
+.intro {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  margin: 14px 0 32px;
+  max-width: 380px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.details a, .details > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.details > a:hover { opacity: 0.85; }
+
+.details span {
+  font-size: 1.2rem;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.details small {
+  display: block;
+  font-size: .68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 3px;
+  font-weight: 700;
+}
+
+.details strong {
+  font-size: .96rem;
+  color: var(--white);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.actions .btn { width: 100%; padding: 16px 24px; }
+
+.mapNote {
+  font-size: .82rem;
+  color: rgba(255, 255, 255, 0.45);
+  text-align: center;
+  font-style: italic;
+  padding: 8px;
+}
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; gap: 32px; }
+  .actions { max-width: 340px; margin: 0 auto; width: 100%; }
+}
